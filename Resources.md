@@ -1,6 +1,12 @@
-Ores:
+<details>
+<summary>Natural Resources</summary>
+
+* ![Sand](https://imgur.com/PXRfbSM.png) Regolith
+* ![Sand](https://imgur.com/PXRfbSM.png) Water (Ice)
+* ![Sand](https://imgur.com/PXRfbSM.png) Iron ore
+
 Regolith (rocks, dust, and sand)
--	40%
+- 40%
 -	Used for constructing buildings, roads, and pathways
 -	Gathered by mining or through excavation equipment
 Water (ice)
@@ -64,7 +70,11 @@ Dysprosium ore
 -	Used in high-strength magnets, lasers, and nuclear reactors.
 -	Gathered through mining and refining processes
 
-Gases:
+</details>
+
+<details>
+<summary>Gases:</summary>
+
 Carbon dioxide
 -	90%
 -	Used for producing oxygen, fuel, and as a coolant in certain systems
@@ -86,7 +96,11 @@ Argon
 -	Used as an inert gas for pressurizing habitats, shielding, and industrial processes
 -	Gathered by extracting and purifying argon from the Martian atmosphere
 
-Other Materials:
+</details>
+
+<details>
+<summary>Other Materials:</summary>
+
 Martian Dust
 -	10%
 -	Used as an additive in construction materials to improve insulation and structural integrity
@@ -108,3 +122,5 @@ Concrete
 Polymer Materials
 -	Used for manufacturing various components, insulation, and flexible structures
 -	Produced by extracting and processing organic compounds from carbon dioxide or other sources
+
+<details>
